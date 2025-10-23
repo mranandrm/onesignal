@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "964465003151",
+    "project_id": "small-shop-53274",
+    "storage_bucket": "small-shop-53274.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964465003151:android:05aab5dafafe6d4173befa",
+        "android_client_info": {
+          "package_name": "com.example.firebase_small_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx8UMoJ9lPsmUfs0Z_6u6C_4_aJplER5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964465003151:android:fd466044c764708173befa",
+        "android_client_info": {
+          "package_name": "com.example.onesignal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx8UMoJ9lPsmUfs0Z_6u6C_4_aJplER5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
